@@ -1,11 +1,11 @@
-## Documentation
+### Documentation
 
-* [Project Proposal](https://docs.google.com/document/d/1y-KpW9MqtnXpzPwqvfNuh37kDbbEZeapZqWWEsClZEk/edit?usp=drive_link)
 * [Brain Dump](https://docs.google.com/document/d/1gWfZ3eSsCMIqiCiv8Qhvax8HlhM990Swj55u2SwPmW4/edit?usp=drive_link)
+* [Project Proposal](https://docs.google.com/document/d/1y-KpW9MqtnXpzPwqvfNuh37kDbbEZeapZqWWEsClZEk/edit?usp=drive_link)
 * [Project Requirements & User Stories](https://docs.google.com/document/d/1qsZFrmBH35bP2KuN42VFU2NKS3KcyJfxRdbG3SxZl8M/edit?usp=sharing)
 
 
-## Quick Links
+### Quick Links
 
 * [Website]()
 * [Scrum Notes](https://docs.google.com/spreadsheets/d/13zvHCw9jZyKC3vIn59uxBkugWB8fkA0PphrQhdwASrc/edit?usp=sharing)
