@@ -5,7 +5,6 @@
 * Project Requirements & User Stories:
   * [High Level Analysis](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-2/wiki/High-Level-Analysis)
 
-
 ### Quick Links
 
 * [Website]()
