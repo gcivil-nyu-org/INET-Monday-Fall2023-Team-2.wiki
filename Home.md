@@ -1,5 +1,7 @@
 # Symbi Wiki Home
-Welcome to the Symbi GitHub Repository Wiki! 
+Welcome to the Symbi GitHub Repository Wiki!  
+
+<img src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-2/assets/119933910/02f0a22e-38d9-4489-92b5-ed2c99db654b" width=10% height=10%>
 
 ## About Symbi
 Symbi is an application that allows NYU students to learn new skills, accomplish tasks, and try new activities with others in their community. We challenge the idea that valued exchanges are necessary for growth or accomplishment, focusing on symbiotic relationships to form a healthier student community. 
@@ -27,3 +29,4 @@ Whether you want to learn yoga, cook, do homework, or even go grocery shopping, 
 [NYU SSO Integration](https://wikis.nyu.edu/download/attachments/40274104/IntegratingwithNYUWebSingleSign-Onv.3.5.pdf? version=1&modificationDate=1517417865965&api=v2)  
 
 </details>
+
