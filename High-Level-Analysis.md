@@ -136,4 +136,4 @@ As a user, I want to set my preferences for the discovery page so that I can vie
 
 ### Note 
 
-Each user story’s acceptance criteria are crucial in defining the expected outcome and ensuring that the development team and stakeholders (our professor 😉) have a mutual understanding of what is to be developed. **These should be refined and detailed further during the backlog refinement and sprint planning phases of the project.**
+Each user story’s acceptance criteria are crucial in defining the expected outcome and ensuring that the development team and stakeholders (our professor & TA in this case 😄) have a mutual understanding of what is to be developed. **These should be refined and detailed further during the backlog refinement and sprint planning phases of the project.**
