@@ -114,6 +114,20 @@ As an administrator, I want to manage user accounts and handle reports to mainta
 - Administrators can handle user reports and take appropriate actions.
 - Administrators can communicate with users regarding reports and actions taken.
 
+### User Story 5.3
+As a user, I want to provide feedback of my experience of the system for better user experience in the future. 
+
+**Acceptance Criteria**:
+- User can write their feedbacks on their experience and send to administrators 
+- User can receive response from administrators on their report
+
+### User Story 5.4 
+As an administrator, I want to learn how users think about my system and the corresponding improvement area
+- Administrator can view users feedbacks and their experiences
+- Administrator can respond by initiating a chat with users to understand more about their experience
+
+**Acceptance Criteria
+
 ## Epic 6: User Profile and Preferences
 ### User Story 6.1
 As a user, I want to set up and edit my profile so that I can share my interests and preferences with other users.
