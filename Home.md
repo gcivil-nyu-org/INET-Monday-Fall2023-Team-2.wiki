@@ -1,6 +1,11 @@
 # Symbi Wiki Home
 Welcome to the Symbi GitHub Repository Wiki! 
 
+## About Symbi
+Symbi is an application that allows NYU students to learn new skills, accomplish tasks, and try new activities with others in their community. We challenge the idea that valued exchanges are necessary for growth or accomplishment, focusing on symbiotic relationships to form a healthier student community. 
+
+Whether you want to learn yoga, cook, do homework, or even go grocery shopping, simply post that you are looking for buddies to do it with you. Other students will see this post on their feed and can connect with you, the poster, to meet up and get it done. Using Symbi, students simultaneously can accomplish tasks or try new activities and have opportunities to make friends in the real world based on similar needs and interests rather than appearances and digital personas. 
+
 ## Project Requirements & User Stories:
 [High Level Analysis](wiki/High-Level-Analysis)
 
