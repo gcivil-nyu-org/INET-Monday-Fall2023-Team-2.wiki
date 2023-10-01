@@ -1,6 +1,6 @@
 # High Level Context Diagram
 
-** put here **
+![High Level Context Diagram](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-2/assets/108762244/a928a3f0-a900-463d-a508-e3fff6aba66a)
 
 # User Personas
 
