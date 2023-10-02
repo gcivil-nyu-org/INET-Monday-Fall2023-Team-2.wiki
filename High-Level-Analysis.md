@@ -132,6 +132,7 @@ As a user, I want to connect with other students so that I can see their posts a
 - Users can send connection requests to post creators.
 - Users receive notifications for incoming connection requests.
 - Users can accept or decline connection requests.
+- Users can view their own connections on their Profile page.
 - Posts from other users that a user is connected with show up on the Home page feed.
 - When a user types '@' in a post description or comment, connected users' names show as suggestions.
 
@@ -171,6 +172,13 @@ As a user, I want to manage my account settings from my Profile page.
 - Users can request to change their password.
 
 ### User Story 5.3
+As a user, I want to manage my connections from my Profile page.
+
+**Acceptance Criteria**:
+- Users can view all of their connections and click to view user profiles of their connections.
+- Users can remove connections.
+
+### User Story 5.4
 As a user, I want to provide feedback on my experiences with the application. 
 
 **Acceptance Criteria**:
