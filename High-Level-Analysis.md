@@ -56,7 +56,7 @@ As a user, I want to create a post so that I can find buddies to learn new skill
 - Users can enter post details such as activity title, description, tags, location, and time.
 - Users receive confirmation upon successful post creation.
 - The post appears on the poster's home page feed and their profile page.
-- The post is visible to other users through the home page or discovery page.
+- The post is visible to other users through the Home or Discovery pages.
 
 ### User Story 2.2
 As a user, I want to edit my post so that I can update information or correct errors.
