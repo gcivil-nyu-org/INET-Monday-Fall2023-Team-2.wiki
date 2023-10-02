@@ -83,9 +83,9 @@ As a user, I want to delete my post.
 - Users receive confirmation upon successful post deletion.
 - The post is removed immediately from the discovery and home pages of other users.
 
-## Epic 3: Discovery & Exploration??
+## Epic 3: Discovery & Exploration
 ### User Story 3.1
-As a user, I want to scroll through posts on my discovery page so that I can find and search for interesting activities and potential buddies.
+As a user, I want to scroll through posts on my Discovery page so that I can find and search for interesting activities and potential buddies.
 
 **Acceptance Criteria**:
 - Users can view a feed of posts on their discovery page.
@@ -93,7 +93,7 @@ As a user, I want to scroll through posts on my discovery page so that I can fin
 - Posts are displayed with relevant details such as activity, location, time, and user.
 
 ### User Story 3.2
-As a user, I want to explore tags on my discovery page so that I can discover new things that might surprise me.
+As a user, I want to explore tags on my Discovery page so that I can discover new things that might surprise me.
 
 **Acceptance Criteria**:
 - Users can view suggested tags to explore above their Discovery feed.
