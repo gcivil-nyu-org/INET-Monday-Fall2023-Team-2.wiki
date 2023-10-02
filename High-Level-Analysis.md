@@ -41,10 +41,18 @@ As a user, I want to reset my password in case I forget it.
 - Users can create a new password using the reset link.
 
 ### User Story 1.4
+As a user, I want to change my password.
+
+**Acceptance Criteria**:
+- Users can click to change their password from the Settings section in their Profile page.
+- Users can enter a new password.
+- Users log in using this new password immediately.
+
+### User Story 1.5
 As a user, I want to delete my account.
 
 **Acceptance Criteria**:
-- Users can request that their account be deleted.
+- Users can request from the Settings section in their Profile page that their account be deleted.
 - The deleted profile and its posts are immediately removed from the application.
 - The NYU email of the user that deleted their account can now be used to create a new account.
 
@@ -159,7 +167,8 @@ As a user, I want to manage my account settings from my Profile page.
 
 **Acceptance Criteria**:
 - Users can manage notification settings.
-- Users can delete their account
+- Users can request to delete their account.
+- Users can request to change their password.
 
 ### User Story 5.3
 As a user, I want to provide feedback of my experience of the system for better user experience in the future. 
