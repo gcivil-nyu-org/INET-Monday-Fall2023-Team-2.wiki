@@ -14,21 +14,22 @@ Administrators play a pivotal role in maintaining the safety and security of the
 
 # Epics
 
-## Epic 1: User Account Management
+## Epic 1: User Account Creation & Management
 ### User Story 1.1
 As a new user, I want to register so that I can create an account and use the app.  
 
 **Acceptance Criteria**:
-- Users can enter their details (i.e. NYU emails) to create a new account.
+- Users can enter their details (NYU email, password) to create a new account.
 - Users receive confirmation upon successful registration.
 - Registered users can log in immediately after registration.
+- Users can receive a message if an account already exists with that NYU email, prompting them to login or reset their password.
 
 ### User Story 1.2
 As an existing user, I want to log in so that I can access my account and use the app.
 
 **Acceptance Criteria**:
-- Users can log in using their NYU email IDs.
-- Users receive an error message for invalid/non-existent email IDs.
+- Users can log in using their NYU email.
+- Users receive an error message for incorrect email or password.
 - Users can access the app’s features upon successful login.
 
 ### User Story 1.3
@@ -36,17 +37,26 @@ As a user, I want to reset my password in case I forget it.
 
 **Acceptance Criteria**:
 - Users can request a password reset.
-- Users receive a password reset link via email.
+- Users receive a password reset link to their NYU email.
 - Users can create a new password using the reset link.
 
-## Epic 2: Post Creation and Management
+### User Story 1.4
+As a user, I want to delete my account.
+
+**Acceptance Criteria**:
+- Users can request that their account be deleted.
+- The deleted profile and its posts are immediately removed from the application.
+- The NYU email of the user that deleted their account can now be used to create a new account.
+
+## Epic 2: Post Creation & Management
 ### User Story 2.1
 As a user, I want to create a post so that I can find buddies to learn new skills or accomplish tasks together.
 
 **Acceptance Criteria**:
-- Users can enter post details such as activity, location, and time.
+- Users can enter post details such as activity title, description, tags, location, and time.
 - Users receive confirmation upon successful post creation.
-- The post is visible to other users on their discovery page.
+- The post appears on the poster's home page feed and their profile page.
+- The post is visible to other users through the home page or discovery page.
 
 ### User Story 2.2
 As a user, I want to edit my post so that I can update information or correct errors.
@@ -57,62 +67,99 @@ As a user, I want to edit my post so that I can update information or correct er
 - Modified post details are updated immediately for other users to view.
 
 ### User Story 2.3
-As a user, I want to delete my post when it is no longer relevant or needed.
+As a user, I want to archive my post when it is no longer relevant or needed.
+
+**Acceptance Criteria**:
+- Users can archive their existing posts.
+- Users receive confirmation upon successful post archival.
+- The post is visible to only the poster in the Archive section of the poster's profile page.
+- The post is removed immediately from the discovery and home pages of other users.
+
+### User Story 2.4
+As a user, I want to delete my post.
 
 **Acceptance Criteria**:
 - Users can delete their existing posts.
 - Users receive confirmation upon successful post deletion.
-- The post is removed immediately from the discovery page of other users.
+- The post is removed immediately from the discovery and home pages of other users.
 
-## Epic 3: Discovery and Connection
+## Epic 3: Discovery & Exploration??
 ### User Story 3.1
-As a user, I want to view posts on my discovery page so that I can find interesting activities and potential buddies.
+As a user, I want to scroll through posts on my discovery page so that I can find and search for interesting activities and potential buddies.
 
 **Acceptance Criteria**:
-- Users can view a list of posts on their discovery page.
+- Users can view a feed of posts on their discovery page.
+- Users' Discovery feed will be generated based on profile information (tags, major, etc).
 - Posts are displayed with relevant details such as activity, location, time, and user.
 
 ### User Story 3.2
-As a user, I want to connect with other students so that we can meet up and participate in activities together.
+As a user, I want to explore tags on my discovery page so that I can discover new things that might surprise me.
+
+**Acceptance Criteria**:
+- Users can view suggested tags to explore above their Discovery feed.
+- Users can click on a tag to see a Discovery feed filtered by that tag.
+- Users can click a back arrow in the top left to go back to the main Discovery feed.
+
+### User Story 3.3
+As a user, I want to search and filter Discovery page so that I can view posts in a more tailored way.
+
+**Acceptance Criteria**:
+- Users can search for posts by relevant tags, activities, locations, times, and users.
+- Users can filter their Discovery feed by tags and poster details.
+- Filter changes are applied immediately to the Discovery page.
+
+## Epic 4: User Interaction & Connection
+### User Story 4.1
+As a user, I want to send and receive private messages to and from other users so that we can chat and coordinate activities.
+
+**Acceptance Criteria**:
+- Users can send and receive private messages.
+- Users receive notifications for new messages.
+- Chats are saved and can be viewed at any time in the Chats page.
+
+### User Story 4.2
+As a user, I want to connect with other students so that I can see their posts and become friends with them.
 
 **Acceptance Criteria**:
 - Users can send connection requests to post creators.
 - Users receive notifications for incoming connection requests.
 - Users can accept or decline connection requests.
+- Posts from other users that a user is connected with show up on the Home page feed.
+- When a user types '@' in a post description or comment, connected users' names show as suggestions.
 
-## Epic 4: User Interaction and Communication
-### User Story 4.1
-As a user, I want to send private messages to other users so that I can communicate and coordinate activities.
-
-**Acceptance Criteria**:
-- Users can send and receive private messages.
-- Users receive notifications for new messages.
-- Conversations are saved and can be viewed later.
-
-### User Story 4.2
-As a user, I want to receive notifications about new messages and connections so that I am updated on interactions related to me.
+### User Story 4.3
+As a user, I want to be able to interact with a poster and other users through a post's comment section.
 
 **Acceptance Criteria**:
-- Users receive notifications for new messages, connections, and other relevant activities.
-- Users can access the related feature directly from the notification.
-- Users can customize notification settings.
+- Users can write and post comments on posts.
+- Users can edit their own comments on posts.
+- Users can delete their own comments from posts.
+- Users can mention users in comments.
 
-## Epic 5: Admin Moderation and Management
+### User Story 4.4
+As a user, I want to receive notifications so that I am updated on interactions related to me.
+
+**Acceptance Criteria**:
+- Users receive notifications for new messages, connections, and mentions in comments, etc.
+- Users can click on the notification to be taken to the relevant page, post, or comment.
+
+## Epic 5: User Profile & Experience
 ### User Story 5.1
-As an administrator, I want to moderate posts and user interactions to ensure a safe and positive environment within the app.
+As a user, I want to set up and edit my public profile so that I can share my interests and preferences with other users.
 
 **Acceptance Criteria**:
-- Administrators can view and manage all posts and user interactions.
-- Administrators can take appropriate actions, such as deleting posts or suspending users.
-- Administrators receive notifications for reported posts or interactions.
+- Users can add profile details such as name, major, and interested tags upon account creation.
+- Users can click a button to modify profile details at any time.
+- Users can click a button to save profile modifications.
+- Profile modifications are updated and immediately visible to all users.
+- Other users can view a user's profile by clicking on their name, tag, or icon (depending on the feature they are interacting with).
 
 ### User Story 5.2
-As an administrator, I want to manage user accounts and handle reports to maintain the integrity of the app.
+As a user, I want to manage my account settings from my Profile page.
 
 **Acceptance Criteria**:
-- Administrators can view and manage user accounts.
-- Administrators can handle user reports and take appropriate actions.
-- Administrators can communicate with users regarding reports and actions taken.
+- Users can manage notification settings.
+- Users can delete their account
 
 ### User Story 5.3
 As a user, I want to provide feedback of my experience of the system for better user experience in the future. 
@@ -121,29 +168,29 @@ As a user, I want to provide feedback of my experience of the system for better 
 - User can write their feedbacks on their experience and send to administrators 
 - User can receive response from administrators on their report
 
-### User Story 5.4 
-As an administrator, I want to learn how users think about my system and the corresponding improvement area
-- Administrator can view users feedbacks and their experiences
-- Administrator can respond by initiating a chat with users to understand more about their experience
-
-**Acceptance Criteria
-
-## Epic 6: User Profile and Preferences
+## Epic 6: Safety & Moderation
 ### User Story 6.1
-As a user, I want to set up and edit my profile so that I can share my interests and preferences with other users.
+As an administrator, I want to moderate posts and user interactions to ensure a safe and positive environment within the app.
 
 **Acceptance Criteria**:
-- Users can add and modify profile details such as name, interests, and preferences.
-- Users can view other users’ profiles.
-- Profile changes are saved and updated immediately.
+- Administrators can view and manage all posts and user interactions such as comments and chats.
+- Administrators can take appropriate actions, such as deleting posts, comments, or suspending users.
+- Administrators receive notifications for reported posts or interactions such as comments and chats.
 
 ### User Story 6.2
-As a user, I want to set my preferences for the discovery page so that I can view posts that are relevant to my interests.
+As an administrator, I want to manage user accounts and handle reports to maintain the integrity of the app.
 
 **Acceptance Criteria**:
-- Users can set and modify their preferences for the discovery page.
-- The discovery page displays posts based on user preferences.
-- Preference changes are applied immediately to the discovery page.
+- Administrators can view and manage user accounts.
+- Administrators can take appropriate actions such as deleting user accounts and banning that NYU email from the app.
+- Administrators can communicate with users regarding reports and actions taken.
+
+### User Story 6.3  
+As an administrator, I want to learn how users think about the application and personally address any issues they may have. 
+
+**Acceptance Criteria** 
+- Administrators can view user feedback.
+- Administrators can respond by professionally emailing users about their experiences and offering solutions.
 
 
 <br>
