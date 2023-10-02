@@ -101,7 +101,7 @@ As a user, I want to explore tags on my Discovery page so that I can discover ne
 - Users can click a back arrow in the top left to go back to the main Discovery feed.
 
 ### User Story 3.3
-As a user, I want to search and filter Discovery page so that I can view posts in a more tailored way.
+As a user, I want to search and filter the Discovery page so that I can view posts in a more tailored way.
 
 **Acceptance Criteria**:
 - Users can search for posts by relevant tags, activities, locations, times, and users.
