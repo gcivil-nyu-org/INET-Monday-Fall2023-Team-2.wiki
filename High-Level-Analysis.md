@@ -171,14 +171,23 @@ As a user, I want to manage my account settings from my Profile page.
 - Users can request to change their password.
 
 ### User Story 5.3
-As a user, I want to provide feedback of my experience of the system for better user experience in the future. 
+As a user, I want to provide feedback on my experiences with the application. 
 
 **Acceptance Criteria**:
-- User can write their feedbacks on their experience and send to administrators 
-- User can receive response from administrators on their report
+- User can submit general feedback from their Profile page. 
+- User feedback is sent to administrators.
 
 ## Epic 6: Safety & Moderation
 ### User Story 6.1
+As an administrator, I want to report inappropriate, harmful, or offensive content and users.
+
+**Acceptance Criteria**:
+- Users can report posts by clicking an icon that will appear in the post.
+- Users can report comments by clicking an icon that will appear next to the comment.
+- Users can report chats by clicking an icon that will appear in the chat details.
+- Users can report other user profiles (not their own) by clicking on an icon that will appear at the bottom of the user's profile.
+
+### User Story 6.2
 As an administrator, I want to moderate posts and user interactions to ensure a safe and positive environment within the app.
 
 **Acceptance Criteria**:
@@ -186,7 +195,7 @@ As an administrator, I want to moderate posts and user interactions to ensure a 
 - Administrators can take appropriate actions, such as deleting posts, comments, or suspending users.
 - Administrators receive notifications for reported posts or interactions such as comments and chats.
 
-### User Story 6.2
+### User Story 6.3
 As an administrator, I want to manage user accounts and handle reports to maintain the integrity of the app.
 
 **Acceptance Criteria**:
@@ -194,7 +203,7 @@ As an administrator, I want to manage user accounts and handle reports to mainta
 - Administrators can take appropriate actions such as deleting user accounts and banning that NYU email from the app.
 - Administrators can communicate with users regarding reports and actions taken.
 
-### User Story 6.3  
+### User Story 6.4  
 As an administrator, I want to learn how users think about the application and personally address any issues they may have. 
 
 **Acceptance Criteria** 
