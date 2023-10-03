@@ -72,13 +72,6 @@ As a user, I want to create and update the public profile associated with my acc
 - Profile modifications are updated and immediately visible to all users.
 - Other users can view a user's profile by clicking on their name, tag, or icon (depending on the feature they are interacting with).
 
-### User Story 1.8
-As a user, I want to manage my connections so that I can build and monitor the social circle I have establish within the app.
-
-**Acceptance Criteria**:
-- Users can view all of their connections and click to view user profiles of their connections.
-- Users can remove connections.
-
 ## Epic 2: Post Creation & Management
 ### User Story 2.1
 As a user, I want to create a post so that I can find buddies to learn new skills or accomplish tasks together.
@@ -139,41 +132,40 @@ As a user, I want to search and filter the Discovery page so that I can view pos
 - Users can filter their Discovery feed by tags and poster details.
 - Filter changes are applied immediately to the Discovery page.
 
-## Epic 4: User Interaction & Connection
+## Epic 4: User Interactions & Connections
 ### User Story 4.1
-As a user, I want to send and receive private messages to and from other users so that we can chat and coordinate activities.
+As a user, I want to receive notifications so that I am updated on interactions related to me.
+
+**Acceptance Criteria**:
+- Users receive notifications for new messages, connections, and mentions in comments, etc.
+- Users can click on the notification to be taken to the relevant page, post, or comment.
+
+### User Story 4.2
+As a user, I want to create and update connections with other students so that I can see their posts and become friends with them.
+
+**Acceptance Criteria**:
+- Users can send connection requests to other users.
+- Users receive notifications for incoming connection requests.
+- Users can accept or decline connection requests.
+- Users can view and manage their own connections on their Profile page.
+- Posts from other users that a user is connected with show up on the Home page feed.
+
+### User Story 4.3
+As a user, I want to send and receive private chat messages to and from other users so that we can chat and coordinate activities.
 
 **Acceptance Criteria**:
 - Users can send and receive private messages.
 - Users receive notifications for new messages.
 - Chats are saved and can be viewed at any time in the Chats page.
 
-### User Story 4.2
-As a user, I want to connect with other students so that I can see their posts and become friends with them.
-
-**Acceptance Criteria**:
-- Users can send connection requests to post creators.
-- Users receive notifications for incoming connection requests.
-- Users can accept or decline connection requests.
-- Users can view their own connections on their Profile page.
-- Posts from other users that a user is connected with show up on the Home page feed.
-- When a user types '@' in a post description or comment, connected users' names show as suggestions.
-
-### User Story 4.3
-As a user, I want to be able to interact with a poster and other users through a post's comment section.
+### User Story 4.4
+As a user, I want to be able to publicly interact with a poster and other users through a post's comment section.
 
 **Acceptance Criteria**:
 - Users can write and post comments on posts.
 - Users can edit their own comments on posts.
 - Users can delete their own comments from posts.
 - Users can mention users in comments.
-
-### User Story 4.4
-As a user, I want to receive notifications so that I am updated on interactions related to me.
-
-**Acceptance Criteria**:
-- Users receive notifications for new messages, connections, and mentions in comments, etc.
-- Users can click on the notification to be taken to the relevant page, post, or comment.
 
 ## Epic 5: User Experience & Safety
 ### User Story 5.1
