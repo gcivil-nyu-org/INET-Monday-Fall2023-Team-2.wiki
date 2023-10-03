@@ -61,8 +61,6 @@ As a user, I want to manage my account settings so that I can customize my exper
 
 **Acceptance Criteria**:
 - Users can manage notification settings.
-- Users can request to delete their account.
-- Users can request to change their password.
 
 ### User Story 1.7
 As a user, I want to set up and edit the public profile associated with my account so that I can share my interests and preferences with other users.
