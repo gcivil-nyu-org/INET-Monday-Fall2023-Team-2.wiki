@@ -107,6 +107,18 @@ As a user, I want to delete my post.
 - Users receive confirmation upon successful post deletion.
 - The post is removed immediately from the discovery and home pages of other users.
 
+### User Story 2.5
+As a user, I want to view all of my active posts so that I can manage them.
+
+**Acceptance Criteria**:
+- Users can view all active posts displayed in a grid format under the Active Posts tab on their profile page.
+
+### User Story 2.6
+As a user, I want to view all of my active posts so that I can manage them.
+
+**Acceptance Criteria**:
+- Users can view all active posts displayed in a grid format under the Archived Posts tab on their profile page.
+
 ## Epic 3: The Home Page
 ### User Story 3.1
 As a user, I want to scroll through posts on my Home page so that I can see posts recommended for me based on my interests and connections.
