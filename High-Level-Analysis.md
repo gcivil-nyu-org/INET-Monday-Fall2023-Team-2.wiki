@@ -1,6 +1,6 @@
 # High Level Context Diagram
 
-![High Level Context Diagram](https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-2/assets/108762244/a928a3f0-a900-463d-a508-e3fff6aba66a)
+<img width="2708" alt="Symbi High Level Context Diagram (2)" src="https://github.com/gcivil-nyu-org/INET-Monday-Fall2023-Team-2/assets/119933910/b5c899a5-f5c6-4628-8613-6c8578004087">
 
 # User Personas
 
