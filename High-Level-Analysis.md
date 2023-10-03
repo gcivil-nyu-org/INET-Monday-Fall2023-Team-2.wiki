@@ -114,7 +114,7 @@ As a user, I want to view all of my active posts so that I can manage them.
 - Users can view all active posts displayed in a grid format under the Active Posts tab on their profile page.
 
 ### User Story 2.6
-As a user, I want to view all of my active posts so that I can manage them.
+As a user, I want to view all of my archived posts so that I can manage them.
 
 **Acceptance Criteria**:
 - Users can view all active posts displayed in a grid format under the Archived Posts tab on their profile page.
