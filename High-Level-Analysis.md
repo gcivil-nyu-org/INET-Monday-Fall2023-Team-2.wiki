@@ -98,7 +98,7 @@ As a user, I want to edit my post so that I can update information or correct er
 - Modified post details are updated immediately for other users to view.
 
 ### User Story 2.3
-As a user, I want to archive my post when it is no longer relevant or needed.
+As a user, I want to archive my post so that it is no longer shown to other users and is closed for comments.
 
 **Acceptance Criteria**:
 - Users can archive their existing posts.
