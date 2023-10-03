@@ -107,40 +107,43 @@ As a user, I want to delete my post.
 - Users receive confirmation upon successful post deletion.
 - The post is removed immediately from the discovery and home pages of other users.
 
-## Epic 3: Discovery & Exploration
+## Epic 3: The Home Page
 ### User Story 3.1
-As a user, I want to scroll through posts on my Discovery page so that I can find and search for interesting activities and potential buddies.
+As a user, I want to scroll through posts on my Home page so that I can see posts recommended for me based on my interests and connections.
 
 **Acceptance Criteria**:
-- Users can view a feed of posts on their discovery page.
-- Users' Discovery feed will be generated based on profile information (tags, major, etc).
+- Users can view a feed of posts on their home page.
+- Users' Home page feed will be generated based on the user's connections and profile information (tags, major, etc).
 - Posts are displayed with relevant details such as activity, location, time, and user.
 
-### User Story 3.2
-As a user, I want to explore tags on my Discovery page so that I can discover new things that might surprise me.
-
-**Acceptance Criteria**:
-- Users can view suggested tags to explore above their Discovery feed.
-- Users can click on a tag to see a Discovery feed filtered by that tag.
-- Users can click a back arrow in the top left to go back to the main Discovery feed.
-
-### User Story 3.3
-As a user, I want to search and filter the Discovery page so that I can view posts in a more tailored way.
-
-**Acceptance Criteria**:
-- Users can search for posts by relevant tags, activities, locations, times, and users.
-- Users can filter their Discovery feed by tags and poster details.
-- Filter changes are applied immediately to the Discovery page.
-
-## Epic 4: User Interactions & Connections
+## Epic 4: The Discovery Page
 ### User Story 4.1
+As a user, I want to browse through categories of posts tailored to my profile on my Discovery page so that I can explore a wider range of posts than my Home page offers.
+
+**Acceptance Criteria**:
+- Users can view recommended categories (tags, interests, etc.) on their Discovery page.
+- Recommended categories on the Discovery page are generated based on the user's profile information such as tagged interests as well as the app's most popular and most recent posts.
+- Users can click on a category to view a feed of posts in that category.
+- Posts are displayed with relevant details such as activity, location, time, and user.
+
+### User Story 4.2
+As a user, I want to search and filter the Discovery page so that I can access the full database of active posts in an easy way.
+
+**Acceptance Criteria**:
+- Users can type into the search bar on the Discovery page.
+- Users can press enter from the search bar to display search results on the Discovery page in a feed.
+- The search returns relevant results based on matches found in post titles, tags, users, and post descriptions. 
+- Users can filter their search results by tags and poster details.
+
+## Epic 5: User Interactions & Connections
+### User Story 5.1
 As a user, I want to receive notifications so that I am updated on interactions related to me.
 
 **Acceptance Criteria**:
 - Users receive notifications for new messages, connections, and mentions in comments, etc.
 - Users can click on the notification to be taken to the relevant page, post, or comment.
 
-### User Story 4.2
+### User Story 5.2
 As a user, I want to create and update connections with other students so that I can see their posts and become friends with them.
 
 **Acceptance Criteria**:
@@ -150,7 +153,7 @@ As a user, I want to create and update connections with other students so that I
 - Users can view and manage their own connections on their Profile page.
 - Posts from other users that a user is connected with show up on the Home page feed.
 
-### User Story 4.3
+### User Story 5.3
 As a user, I want to send and receive private chat messages to and from other users so that we can chat and coordinate activities.
 
 **Acceptance Criteria**:
@@ -158,7 +161,7 @@ As a user, I want to send and receive private chat messages to and from other us
 - Users receive notifications for new messages.
 - Chats are saved and can be viewed at any time in the Chats page.
 
-### User Story 4.4
+### User Story 5.4
 As a user, I want to be able to publicly interact with a poster and other users through a post's comment section.
 
 **Acceptance Criteria**:
@@ -167,15 +170,15 @@ As a user, I want to be able to publicly interact with a poster and other users 
 - Users can delete their own comments from posts.
 - Users can mention users in comments.
 
-## Epic 5: User Experience & Safety
-### User Story 5.1
+## Epic 6: User Experience & Safety
+### User Story 6.1
 As a user, I want to provide feedback on my experiences with the application so that issues can be resolved. 
 
 **Acceptance Criteria**:
 - User can submit general feedback from their Profile page. 
 - User feedback is sent to administrators.
 
-### User Story 5.2
+### User Story 6.2
 As a user, I want to report inappropriate, harmful, or offensive content and users.
 
 **Acceptance Criteria**:
@@ -184,7 +187,7 @@ As a user, I want to report inappropriate, harmful, or offensive content and use
 - Users can report chats by clicking an icon that will appear in the chat details.
 - Users can report other user profiles (not their own) by clicking on an icon that will appear at the bottom of the user's profile.
 
-### User Story 5.3
+### User Story 6.3
 As an administrator, I want to moderate posts and user interactions to ensure a safe and positive environment within the app.
 
 **Acceptance Criteria**:
@@ -192,7 +195,7 @@ As an administrator, I want to moderate posts and user interactions to ensure a 
 - Administrators can take appropriate actions, such as deleting posts, comments, or suspending users.
 - Administrators receive notifications for reported posts or interactions such as comments and chats.
 
-### User Story 5.4
+### User Story 6.4
 As an administrator, I want to manage user accounts and handle reports to maintain the integrity of the app.
 
 **Acceptance Criteria**:
@@ -200,7 +203,7 @@ As an administrator, I want to manage user accounts and handle reports to mainta
 - Administrators can take appropriate actions such as deleting user accounts and banning that NYU email from the app.
 - Administrators can communicate with users regarding reports and actions taken.
 
-### User Story 5.5
+### User Story 6.5
 As an administrator, I want to learn how users think about the application and personally address any issues they may have. 
 
 **Acceptance Criteria** 
