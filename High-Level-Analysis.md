@@ -63,7 +63,7 @@ As a user, I want to manage my account settings so that I can customize my exper
 - Users can manage notification settings.
 
 ### User Story 1.7
-As a user, I want to set up and edit the public profile associated with my account so that I can share my interests and preferences with other users.
+As a user, I want to create and update the public profile associated with my account so that I can share my interests and preferences with other users.
 
 **Acceptance Criteria**:
 - Users can add profile details such as name, major, pronouns, and interested tags upon account creation.
