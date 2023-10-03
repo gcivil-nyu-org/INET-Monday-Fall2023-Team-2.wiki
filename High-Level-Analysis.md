@@ -14,7 +14,7 @@ Administrators play a pivotal role in maintaining the safety and security of the
 
 # Epics
 
-## Epic 1: User Account Creation & Management
+## Epic 1: User Account & Profile Management
 ### User Story 1.1
 As a new user, I want to register so that I can create an account and use the app.  
 
@@ -55,6 +55,31 @@ As a user, I want to delete my account.
 - Users can request from the Settings section in their Profile page that their account be deleted.
 - The deleted profile and its posts are immediately removed from the application.
 - The NYU email of the user that deleted their account can now be used to create a new account.
+
+### User Story 1.6
+As a user, I want to manage my account settings so that I can customize my experience with the application.
+
+**Acceptance Criteria**:
+- Users can manage notification settings.
+- Users can request to delete their account.
+- Users can request to change their password.
+
+### User Story 1.7
+As a user, I want to set up and edit the public profile associated with my account so that I can share my interests and preferences with other users.
+
+**Acceptance Criteria**:
+- Users can add profile details such as name, major, pronouns, and interested tags upon account creation.
+- Users can click a button to modify profile details at any time.
+- Users can click a button to save profile modifications.
+- Profile modifications are updated and immediately visible to all users.
+- Other users can view a user's profile by clicking on their name, tag, or icon (depending on the feature they are interacting with).
+
+### User Story 1.8
+As a user, I want to manage my connections so that I can build and monitor the social circle I have establish within the app.
+
+**Acceptance Criteria**:
+- Users can view all of their connections and click to view user profiles of their connections.
+- Users can remove connections.
 
 ## Epic 2: Post Creation & Management
 ### User Story 2.1
@@ -152,42 +177,16 @@ As a user, I want to receive notifications so that I am updated on interactions 
 - Users receive notifications for new messages, connections, and mentions in comments, etc.
 - Users can click on the notification to be taken to the relevant page, post, or comment.
 
-## Epic 5: User Profile & Experience
+## Epic 5: User Experience & Safety
 ### User Story 5.1
-As a user, I want to set up and edit my public profile so that I can share my interests and preferences with other users.
-
-**Acceptance Criteria**:
-- Users can add profile details such as name, major, and interested tags upon account creation.
-- Users can click a button to modify profile details at any time.
-- Users can click a button to save profile modifications.
-- Profile modifications are updated and immediately visible to all users.
-- Other users can view a user's profile by clicking on their name, tag, or icon (depending on the feature they are interacting with).
-
-### User Story 5.2
-As a user, I want to manage my account settings from my Profile page.
-
-**Acceptance Criteria**:
-- Users can manage notification settings.
-- Users can request to delete their account.
-- Users can request to change their password.
-
-### User Story 5.3
-As a user, I want to manage my connections from my Profile page.
-
-**Acceptance Criteria**:
-- Users can view all of their connections and click to view user profiles of their connections.
-- Users can remove connections.
-
-### User Story 5.4
-As a user, I want to provide feedback on my experiences with the application. 
+As a user, I want to provide feedback on my experiences with the application so that issues can be resolved. 
 
 **Acceptance Criteria**:
 - User can submit general feedback from their Profile page. 
 - User feedback is sent to administrators.
 
-## Epic 6: Safety & Moderation
-### User Story 6.1
-As an administrator, I want to report inappropriate, harmful, or offensive content and users.
+### User Story 5.2
+As a user, I want to report inappropriate, harmful, or offensive content and users.
 
 **Acceptance Criteria**:
 - Users can report posts by clicking an icon that will appear in the post.
@@ -195,7 +194,7 @@ As an administrator, I want to report inappropriate, harmful, or offensive conte
 - Users can report chats by clicking an icon that will appear in the chat details.
 - Users can report other user profiles (not their own) by clicking on an icon that will appear at the bottom of the user's profile.
 
-### User Story 6.2
+### User Story 5.3
 As an administrator, I want to moderate posts and user interactions to ensure a safe and positive environment within the app.
 
 **Acceptance Criteria**:
@@ -203,7 +202,7 @@ As an administrator, I want to moderate posts and user interactions to ensure a 
 - Administrators can take appropriate actions, such as deleting posts, comments, or suspending users.
 - Administrators receive notifications for reported posts or interactions such as comments and chats.
 
-### User Story 6.3
+### User Story 5.4
 As an administrator, I want to manage user accounts and handle reports to maintain the integrity of the app.
 
 **Acceptance Criteria**:
@@ -211,7 +210,7 @@ As an administrator, I want to manage user accounts and handle reports to mainta
 - Administrators can take appropriate actions such as deleting user accounts and banning that NYU email from the app.
 - Administrators can communicate with users regarding reports and actions taken.
 
-### User Story 6.4  
+### User Story 5.5
 As an administrator, I want to learn how users think about the application and personally address any issues they may have. 
 
 **Acceptance Criteria** 
