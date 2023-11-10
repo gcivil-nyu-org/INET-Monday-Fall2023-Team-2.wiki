@@ -27,6 +27,7 @@ Whether you want to learn yoga, cook, do homework, or even go grocery shopping, 
 
 ### References
 - [NYU SSO Integration](https://wikis.nyu.edu/download/attachments/40274104/IntegratingwithNYUWebSingleSign-Onv.3.5.pdf?version=1&modificationDate=1517417865965&api=v2)  
+- [Tailwind CSS Django Installation](https://django-tailwind.readthedocs.io/en/latest/installation.html)
 
 </details>
 
