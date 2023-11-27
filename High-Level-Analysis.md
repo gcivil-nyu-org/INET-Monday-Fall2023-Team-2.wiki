@@ -117,7 +117,7 @@ As a user, I want to view all of my active posts so that I can manage them.
 As a user, I want to view all of my archived posts so that I can manage them.
 
 **Acceptance Criteria**:
-- Users can view all active posts displayed in a grid format under the Archived Posts tab on their profile page.
+- Users can view all archived posts displayed in a grid format under the Archived Posts tab on their profile page.
 
 ## Epic 3: The Home Page
 ### User Story 3.1
