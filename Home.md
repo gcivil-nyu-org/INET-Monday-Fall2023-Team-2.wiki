@@ -30,6 +30,7 @@ Whether you want to learn yoga, cook, do homework, or even go grocery shopping, 
 - [Tailwind CSS Django Installation](https://django-tailwind.readthedocs.io/en/latest/installation.html)
 - [Tailwind Documentation](https://tailwindui.com/documentation)
 - [Free Tailwind Code](https://freefrontend.com/tailwind-code-examples/)
+- [SVG Icons] (https://heroicons.com/)
 
 </details>
 
