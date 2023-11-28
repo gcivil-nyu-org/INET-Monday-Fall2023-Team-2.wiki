@@ -31,7 +31,7 @@ Whether you want to learn yoga, cook, do homework, or even go grocery shopping, 
 - [Tailwind Documentation](https://tailwindui.com/documentation)
 - [Free Tailwind Code](https://freefrontend.com/tailwind-code-examples/)
 - [SVG Icons](https://heroicons.com/)
-- Create Useful .gitignore files with [Toptal.io] (https://www.toptal.com/developers/gitignore?templates=macos,python,django,linux,elasticbeanstalk,node)
+- [Toptal .gitignore Generator](https://www.toptal.com/developers/gitignore?templates=macos,python,django,linux,elasticbeanstalk,node)
 
 </details>
 
